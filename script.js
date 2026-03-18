@@ -16,7 +16,7 @@ const db = getDatabase(app);
 
 let username = localStorage.getItem("html5b_username");
 if (!username) {
-    username = prompt("Enter username:");
+    username = prompt("Enter name:");
     if (username) localStorage.setItem("html5b_username", username);
 }
 const isMod = username === "A_ee12.mod01";
@@ -54,10 +54,10 @@ descInput.style = "width:250px; padding:5px;";
 
 const clearBtn = document.createElement("button");
 clearBtn.textContent = "Reset Canvas";
-clearBtn.onclick = () => { if(confirm("Clear everything?")) ctx.fillRect(0,0,300,300); };
+clearBtn.onclick = () => { if(confirm("reset?")) ctx.fillRect(0,0,300,300); };
 
 const sendBtn = document.createElement("button");
-sendBtn.textContent = "SEND";
+sendBtn.textContent = "sendd.!";
 sendBtn.style = "background:#28a745; color:white; border:none; padding:5px 15px; cursor:pointer; font-weight:bold;";
 
 tools.append(descInput, clearBtn, sendBtn);
